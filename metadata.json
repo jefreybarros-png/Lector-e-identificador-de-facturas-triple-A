@@ -1,0 +1,7 @@
+{
+  "name": "Triple A Invoice Extractor",
+  "description": "Una aplicación avanzada para extraer automáticamente datos estructurados de facturas de servicios públicos Triple A (Barranquilla) utilizando IA. Permite procesar múltiples archivos y exportar los resultados a CSV.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
